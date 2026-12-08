@@ -16,31 +16,13 @@ Turning ideas into projects, with consistency and clean execution.
 
 ---
 
-<table>
-<tr>
-<td width="33%" valign="top">
+## What I do
 
-### Build
+**Build** — Projects from idea to delivery: planning, building and shipping.
 
-Projects from idea to delivery — planning, building and shipping.
+**Create** — Content and digital projects, with attention to detail and identity.
 
-</td>
-<td width="33%" valign="top">
-
-### Create
-
-Content and digital projects, with attention to detail and identity.
-
-</td>
-<td width="33%" valign="top">
-
-### Evolve
-
-Always learning a new tool, improving the process and the result.
-
-</td>
-</tr>
-</table>
+**Evolve** — Always learning a new tool, improving the process and the result.
 
 ---
 
@@ -48,7 +30,12 @@ Always learning a new tool, improving the process and the result.
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=git,github,markdown,linux,android,vscode&theme=dark)](https://skillicons.dev)
+![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 | Area | Tools |
 | --- | --- |
@@ -66,9 +53,6 @@ Always learning a new tool, improving the process and the result.
 <div align="center">
 
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Revnik9z&theme=github_dark)
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Revnik9z&theme=github_dark)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Revnik9z&theme=github_dark)
-![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Revnik9z&theme=github_dark)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Revnik9z&theme=dark&hide_border=true)
 
