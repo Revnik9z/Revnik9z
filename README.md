@@ -2,11 +2,11 @@
 
 # 👋 Olá, eu sou o Revnik9z
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Desenvolvedor+%7C+Criador;Minecraft+Bedrock+%7C+Ideias+que+viram+projeto;Bem-vindo+ao+meu+GitHub)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Desenvolvedor+%7C+Criador;Ideias+que+viram+projeto;Bem-vindo+ao+meu+GitHub)](https://git.io/typing-svg)
 
 <img src="https://github.com/Revnik9z.png" width="180" style="border-radius:50%" alt="Revnik9z" />
 
-**Diones • Brasil 🇧🇷 • Criador do Pax Prevenir**
+**Diones • Brasil 🇧🇷**
 
 </div>
 
@@ -25,8 +25,7 @@
 
 ## 🚀 Sobre mim
 
-- 🎮 Apaixonado por **Minecraft Bedrock** — servidores, mundos e ideias novas
-- 🎬 Criador de conteúdo e projetos, como o comercial **Pax Prevenir**
+- 🎬 Criador de conteúdo e projetos
 - 💡 Gosto de tirar ideias do papel e transformar em projeto de verdade
 - 🌙 Estética escura, anime e aquele clima noturno
 
@@ -34,7 +33,6 @@
 
 <div align="center">
 
-![Minecraft](https://img.shields.io/badge/Minecraft-000000?style=for-the-badge&logo=minecraft&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
