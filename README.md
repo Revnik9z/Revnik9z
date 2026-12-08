@@ -26,6 +26,25 @@ Turning ideas into projects, with consistency and clean execution.
 
 ---
 
+## Projects
+
+Free web tools, live on GitHub Pages — [see them all](https://revnik9z.github.io/).
+
+| Project | What it does |
+| --- | --- |
+| [Pomodoro Timer](https://revnik9z.github.io/pomodoro-timer/) | Focus/break cycles, progress ring and daily stats |
+| [Password Generator](https://revnik9z.github.io/password-generator/) | Strong random passwords, strength meter and history |
+| [Todo List](https://revnik9z.github.io/todo-list/) | Tasks with priorities, filters and search |
+| [Countdown Timer](https://revnik9z.github.io/countdown-timer/) | Countdown to any date, presets and shareable link |
+| [QR Generator](https://revnik9z.github.io/qr-generator/) | QR codes from any text or link, download as PNG |
+| [Color Palette](https://revnik9z.github.io/color-palette/) | Palette generator with lock, HEX copy and CSS export |
+| [Unit Converter](https://revnik9z.github.io/unit-converter/) | Length, weight, temperature and volume |
+| [Typing Test](https://revnik9z.github.io/typing-test/) | Typing speed test — WPM, accuracy and history |
+| [Quote Generator](https://revnik9z.github.io/quote-generator/) | Daily quotes with categories, favorites and sharing |
+| [Notes App](https://revnik9z.github.io/notes-app/) | Fast notes with search, pin and colors |
+
+---
+
 ## Stack
 
 <div align="center">
