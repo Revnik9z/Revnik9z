@@ -1,58 +1,95 @@
-# Diones — Revnik9z
+<div align="center">
 
-**Creator & Developer · Brazil**
+![Revnik9z](banner.png)
 
-I turn ideas into projects. Focused on building, learning and shipping — consistently.
+# Diones · Revnik9z
+
+**Creator & Developer — Brazil**
+
+Turning ideas into projects, with consistency and clean execution.
+
+[![GitHub followers](https://img.shields.io/github/followers/Revnik9z?style=flat-square&color=181717)](https://github.com/Revnik9z)
+[![GitHub stars](https://img.shields.io/github/stars/Revnik9z?style=flat-square&color=181717)](https://github.com/Revnik9z)
+[![Instagram](https://img.shields.io/badge/Instagram-diones._santos-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/diones._santos)
+
+</div>
 
 ---
 
-## About
+<table>
+<tr>
+<td width="33%" valign="top">
 
-Creator and developer based in Brazil, working on personal projects and content. I care about clean execution, consistency and continuous improvement.
+### Build
 
-- Building projects from idea to delivery
-- Learning new tools and technologies
-- Open to collaboration
+Projects from idea to delivery — planning, building and shipping.
+
+</td>
+<td width="33%" valign="top">
+
+### Create
+
+Content and digital projects, with attention to detail and identity.
+
+</td>
+<td width="33%" valign="top">
+
+### Evolve
+
+Always learning a new tool, improving the process and the result.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Tech Stack
+## Stack
 
-| Category | Technologies |
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=git,github,markdown,linux,android,vscode&theme=dark)](https://skillicons.dev)
+
+| Area | Tools |
 | --- | --- |
-| Version Control | Git, GitHub |
-| Web | GitHub Pages, Markdown, HTML |
-| Platforms | Linux, Android |
-| Tools | VS Code |
+| Version Control | Git · GitHub |
+| Web | GitHub Pages · Markdown · HTML |
+| Platforms | Linux · Android |
+| Workflow | VS Code |
 
-<p>
-  <img src="https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
+</div>
 
 ---
 
-## GitHub Analytics
+## Analytics
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Revnik9z&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Revnik9z&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-</p>
+<div align="center">
 
----
+![Stats](https://github-readme-stats.vercel.app/api?username=Revnik9z&show_icons=true&theme=github_dark&hide_border=true&count_private=true&rank_icon=github)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Revnik9z&layout=compact&theme=github_dark&hide_border=true)
 
-## Connect
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Revnik9z&theme=dark&hide_border=true)
 
-<p>
-  <a href="https://instagram.com/diones._santos"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://github.com/Revnik9z"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Revnik9z&theme=github_dark)
+
+</div>
 
 ---
 
-*Diones · Revnik9z*
+## Contributions
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/Revnik9z/Revnik9z/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+---
+
+<div align="center">
+
+**Connect:** [Instagram](https://instagram.com/diones._santos) · [GitHub](https://github.com/Revnik9z)
+
+*Diones · Revnik9z · Brazil*
+
+</div>
