@@ -65,22 +65,12 @@ Always learning a new tool, improving the process and the result.
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Revnik9z&show_icons=true&theme=github_dark&hide_border=true&count_private=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Revnik9z&layout=compact&theme=github_dark&hide_border=true)
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Revnik9z&theme=github_dark)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Revnik9z&theme=github_dark)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Revnik9z&theme=github_dark)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Revnik9z&theme=github_dark)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Revnik9z&theme=dark&hide_border=true)
-
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Revnik9z&theme=github_dark)
-
-</div>
-
----
-
-## Contributions
-
-<div align="center">
-
-![Contribution Snake](https://raw.githubusercontent.com/Revnik9z/Revnik9z/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
