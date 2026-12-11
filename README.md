@@ -42,8 +42,25 @@ Free web tools, live on GitHub Pages — [see them all](https://revnik9z.github.
 | [Typing Test](https://revnik9z.github.io/typing-test/) | Typing speed test — WPM, accuracy and history |
 | [Quote Generator](https://revnik9z.github.io/quote-generator/) | Daily quotes with categories, favorites and sharing |
 | [Notes App](https://revnik9z.github.io/notes-app/) | Fast notes with search, pin and colors |
+| [Expense Tracker](https://revnik9z.github.io/expense-tracker/) | Track expenses by category and monthly total |
+| [Habit Tracker](https://revnik9z.github.io/habit-tracker/) | Daily habits with day streaks |
+| [Scientific Calculator](https://revnik9z.github.io/scientific-calculator/) | Scientific calculator with history and keyboard |
+| [Stopwatch](https://revnik9z.github.io/stopwatch/) | Stopwatch with laps and best lap |
+| [Flashcards](https://revnik9z.github.io/flashcards/) | Study flashcards, flip and memorize |
 
 ---
+
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Revnik9z/Revnik9z/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Revnik9z/Revnik9z/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Revnik9z/Revnik9z/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
 
 ## Stack
 
